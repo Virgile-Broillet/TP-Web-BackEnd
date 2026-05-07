@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Location de Vehicule</title>
+</head>
+<body>
+    <form action="td2controleur.php" method="post">
+        <fieldset>
+            <legend>Location de Vehicule</legend>
+
+            <p>
+                <label for="type">Type :</label>
+                <select name="type" id="type">
+                    <option value="Touristique">Touristique</option>
+                    <option value="Utilitaire">Utilitaire</option>
+                </select>
+            </p>
+
+            <p>Energie :</p>
+            <p>
+                <label for="essence">Essence</label>
+                <input type="radio" name="energie" id="essence" value="Essence">
+            </p>
+            <p>
+                <label for="electrique">Électrique</label>
+                <input type="radio" name="energie" id="electrique" value="Electrique">
+            </p>
+            <p>
+                <label for="GPL">GPL</label>
+                <input type="radio" name="energie" id="GPL" value="GPL">
+            </p>
+
+            <p>
+                <label for="nbj">Nombre de jours :</label>
+                <input type="text" name="nbj" id="nbj" size="5">
+            </p>
+
+            <p>
+                <label for="assurance">Assurance :</label>
+                <input type="checkbox" name="assurance" id="assurance" value="Oui">
+            </p>
+
+            <p>
+                <input type="submit" value="Valider">
+                <input type="reset" value="Réinitialiser">
+            </p>
+        </fieldset>
+    </form>
+</body>
+</html>

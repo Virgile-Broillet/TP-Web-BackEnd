@@ -1,0 +1,29 @@
+<!-- td34vue-form.tpl.html - Partie III -->
+<html lang="fr">
+    <head>
+        <title>Formulaire</title>
+        <meta charset="utf-8">
+        <style type="text/css"></style>
+    </head>
+    
+    <body>
+        <form action="/~vbroillet/TDP3/td34controleur.php" method="post">
+            <fieldset>
+                <legend>Identification</legend>
+                <label for="id_log">Login</label> : 
+                    <input type="text" id="id_log" name="login">  
+                <label for="id_pwd">Mot de passe</label> :
+                    <input type="password" id="id_pwd" name="passwd"> 
+                <label for="id_val"></label>
+                    <input type="submit" id="id_val" value="Valider">
+            </fieldset>
+        </form>
+
+        <p> [onshow.message] </p>
+
+        <p> 
+            <a href="[onshow.cible]"> Retour </a>
+        </p>
+    
+	</body>
+</html>
